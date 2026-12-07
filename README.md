@@ -1,4 +1,8 @@
-# Main Objective
+# MAFAULDA Fault Diagnosis
+
+Predictive-maintenance study: classify **Normal vs Imbalance** faults from vibration sensors, comparing statistical features + Random Forest (`SS_RF.ipynb`) with FFT features + XGBoost (`FFT_XGBoost.ipynb`).
+
+## Main Objective
 
 This project aims to identify types of mechanical failures based on patterns reported by sensors from the **Machinery Fault Dataset (MAFAULDA)**.
 
